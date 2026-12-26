@@ -51,7 +51,7 @@
     "scratch-semantic-release-config": "4.0.2",
     "semantic-release": "25.0.9",
     "source-map-loader": "5.0.0",
-    "ts-loader": "9.6.2",
+    "ts-loader": "10.0.0",
     "typescript": "5.9.3",
     "vitest": "4.1.12",
     "webpack": "5.113.0",
